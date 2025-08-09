@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LY Cars</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; }
+        header { background: #111; color: #fff; padding: 15px; text-align: center; }
+        nav { position: absolute; top: 15px; left: 15px; font-size: 24px; cursor: pointer; }
+        .hero { height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f2f2f2; }
+        .hero img { max-width: 200px; height: auto; }
+        .hero h1 { margin: 15px 0 5px; font-size: 28px; }
+        .hero p { max-width: 600px; text-align: center; font-size: 18px; color: #555; }
+        section { padding: 50px 20px; text-align: center; }
+        .services, .cars { background: #fff; }
+        .car-list { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; }
+        .car { border: 1px solid #ddd; padding: 10px; width: 250px; border-radius: 5px; background: #fafafa; }
+        .car img { max-width: 100%; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>&#9776;</nav>
+        LY Cars
+    </header>
+    <div class="hero">
+        <img src="logo.png" alt="LY Cars Logo">
+        <h1>LY Cars</h1>
+        <p>Sell, trade, or find your dream car. If we don’t have it, we’ll get it for you — best deal, with warranty and peace of mind.</p>
+    </div>
+    <section class="services">
+        <h2>Our Services</h2>
+        <p>We offer car sales, trade-ins, sourcing, and more.</p>
+    </section>
+    <section class="cars">
+        <h2>Available Cars</h2>
+        <div class="car-list">
+            <div class="car">
+                <img src="https://via.placeholder.com/250x150" alt="Car 1">
+                <h3>Car Model 1</h3>
+                <p>$20,000</p>
+            </div>
+            <div class="car">
+                <img src="https://via.placeholder.com/250x150" alt="Car 2">
+                <h3>Car Model 2</h3>
+                <p>$25,000</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
